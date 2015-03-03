@@ -2,7 +2,7 @@ The Derivative website is a treasure trove of information. The Forums are quite 
 
 ### Can you script keyframes?
 
-- [Time slicing: interpolating keyframes importes as tables](http://bit.do/animationCOMP)  (tox)
+- [Time slicing: interpolating keyframes importes as tables](http://bit.do/animationCOMP)  (tox)  
 In short the technique is to create a DAT that has the same format as the DAT created by the AnimationCOMP. Then you can replace your custom Table with the generated table and viola.
 
 - Related: Accessing the complete keyframe data of a CHOP (tox)
