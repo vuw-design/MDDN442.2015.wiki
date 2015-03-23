@@ -2,6 +2,6 @@ Here is a list of very useful tutorials covering aspects of TD that will be of a
 
 Triggers
 =====
+From the founder of Derivative a __VERY__ useful video on a myriad of methods for triggering actions/events
 https://vimeo.com/20819875
 
-From the 
