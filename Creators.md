@@ -12,5 +12,6 @@ EXAMPLE:
 - Robbie Fordyce, Scott Brebner [Infinity Space] (http://rfordyce-mddn442.tumblr.com/), [And Beyond...] (http://scottymastersdesign.wordpress.com/)
 - Iury Painelli, Snehal Poojary; [Earthquakes in NZ](http://nzearthquakes.tumblr.com/)
 - Grandmaster Nick Wellwood, Apprentice Tuakana Metuarau, The Joker [History of VFX](http://masters442.blogspot.co.nz/)
+- (Wee Kiat, Cindy) [History of the Universe] historyoftheuniverse.wordpress.com
 
 - Mohsin Ali www.mohsinali12.blogspot.co.nz
