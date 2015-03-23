@@ -15,4 +15,4 @@ EXAMPLE:
 - Wee Kiat, Cindy; [History of the Universe] (http://historyoftheuniverse.wordpress.com)
 - Patrick Kauraka [VR Time Sequence](http://patscgid.tumblr.com/)
 - Mohsin Ali www.mohsinali12.blogspot.co.nz
-- (Henrietta); [Time Through Motion] (http://timethroughmotion.tumblr.com)
+- Henrietta [Time Through Motion] (http://timethroughmotion.tumblr.com)
