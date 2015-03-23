@@ -10,3 +10,4 @@ EXAMPLE:
 - Joshua Scott, Ben Allen; [World-of-Wikipedia](http://jjscott.github.io/World-of-Wikipedia/) 
 - Ryan Sumner [Time Dilation](http://ryansumner.github.io/MDDN442Project1Concept/)
 - Robbie Fordyce, Scott Brebner [Infinity Space] (http://rfordyce-mddn442.tumblr.com/)
+- Iury Painelli, Snehal Poojary; [Earthquakes in NZ](http://nzearthquakes.tumblr.com/)
