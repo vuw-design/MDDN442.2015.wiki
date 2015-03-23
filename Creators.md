@@ -13,5 +13,5 @@ EXAMPLE:
 - Iury Painelli, Snehal Poojary; [Earthquakes in NZ](http://nzearthquakes.tumblr.com/)
 - Grandmaster Nick Wellwood, Apprentice Tuakana Metuarau, The Joker [History of VFX](http://masters442.blogspot.co.nz/)
 - Wee Kiat, Cindy; [History of the Universe] (http://historyoftheuniverse.wordpress.com)
-
+- Patrick Kauraka [VR Time Sequence](http://patscgid.tumblr.com/)
 - Mohsin Ali www.mohsinali12.blogspot.co.nz
