@@ -16,3 +16,4 @@ EXAMPLE:
 - Patrick Kauraka [VR Time Sequence](http://patscgid.tumblr.com/)
 - Mohsin Ali www.mohsinali12.blogspot.co.nz
 - Henrietta [Time Through Motion] (http://timethroughmotion.tumblr.com)
+- David Kirschberg & Tom Creagh [Gallipoli] (http://decafinateddesign.tumblr.com/) 
